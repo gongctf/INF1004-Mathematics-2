@@ -101,7 +101,7 @@ $$
 $$
 
 Example:  
-Multiply 2 to a vector of (4,2)/$\begin{bmatrix}4 \\ 2\end{bmatrix}$
+Multiply 2 to a vector of (4,2)/$`\begin{bmatrix}4 \\ 2\end{bmatrix}`$
 - $2\begin{bmatrix}4 \\ 2\end{bmatrix}=\begin{bmatrix}8 \\ 4\end{bmatrix}$
 Half a vector of (4,2)
 - $\frac{1}{2}\begin{bmatrix}4 \\ 2\end{bmatrix}=\begin{bmatrix}2 \\ 1\end{bmatrix}$
