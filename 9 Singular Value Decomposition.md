@@ -33,7 +33,7 @@ Let us assume $`A=U \Sigma V^T`$
 # Derivation of SVD Formula (A^TA)
 Because we know $`A^TA=PDP^{-1}`$ and $`A=U\Sigma V^T`$
 
-$$
+```math
 \begin{gathered}
 A^TA=(U\Sigma V^T)^T(U\Sigma V^T)\\
 = (V\Sigma^TU^T)(U\Sigma V^T)\\
@@ -43,10 +43,10 @@ A^TA=(U\Sigma V^T)^T(U\Sigma V^T)\\
 =V\Sigma^{2}V^T~~~~~~ \leftarrow \text{Because }\Sigma\text{ is a diagonal matrix}\\
 \color{white} \rule{8cm}{0.4pt}\\
 A^TA=V\Sigma^{2}V^T\\
-A^TA=PDP^{-1}\\
-
+A^TA=PDP^{-1}
 \end{gathered}
-$$
+```
+
 
 From the above, P=V
 - meaning that V is a matrix of eigenvectors that are orthonormal vectors
@@ -197,7 +197,7 @@ Find Singular Value Decomposition of $`A =\begin{bmatrix}1 & 2 \\ 2 & 2 \\ 2 & 1
 		- Because magnitude of both vectors is just 1
 		- $`\hat{n}`$ is perpendicular to both vectors
 	- $`u_{3}=\frac{1}{\sqrt{ 34 }}\begin{bmatrix}3 \\ 4 \\ 3\end{bmatrix}\times \frac{1}{\sqrt{ 2 }}\begin{bmatrix}1 \\ 0 \\ -1\end{bmatrix}=\begin{bmatrix} \frac{4}{\sqrt{ 34 }}\times\left( -\frac{1}{\sqrt{ 2 }} \right)-0 \\ \frac{3}{\sqrt{ 34 }}\times \frac{1}{\sqrt{ 2 }}-\frac{3}{\sqrt{ 34 }}\times-\frac{1}{\sqrt{ 2 }} \\ 0-\frac{4}{\sqrt{ 34 }}\times \frac{1}{\sqrt{ 2 }}\end{bmatrix}=\begin{bmatrix} -\frac{4}{\sqrt{ 68 }} \\ \frac{6}{\sqrt{ 68 }} \\ -\frac{4}{\sqrt{ 68 }}\end{bmatrix}=\begin{bmatrix}-\frac{4}{\sqrt{ 4\times 17 }} \\ \frac{6}{\sqrt{ 4\times 17 }}  \\ -\frac{4}{\sqrt{ 4\times 17 }}\end{bmatrix}=\begin{bmatrix}-\frac{2}{\sqrt{ 17 }} \\ \frac{3}{\sqrt{ 17 }} \\ -\frac{2}{\sqrt{ 17 }}\end{bmatrix}=\frac{1}{\sqrt{ 17 }}\begin{bmatrix}-2 \\ 3 \\ -2\end{bmatrix}`$
-		- use [](../8Vectors/Vectors.md#Algebraic%20Interpretation%20of%20cross%20product)
+		- use [Algebraic Interpretation of cross product](5%20Vectors.md#Algebraic%20Interpretation%20of%20cross%20product)
 - $`A=U\Sigma V^T`$
 - $`A=\begin{bmatrix} \frac{3}{\sqrt{ 34 }}  & \frac{1}{\sqrt{ 2 }} & -\frac{2}{\sqrt{ 17 }}\\ \frac{4}{\sqrt{ 34 }} & 0 & \frac{3}{\sqrt{ 17 }} \\ \frac{3}{\sqrt{ 34 }} & -\frac{1}{\sqrt{ 2 }} & -\frac{2}{\sqrt{ 17 }} \end{bmatrix}\begin{bmatrix}\sqrt{ 17 } & 0 \\ 0 & 1 \\ 0 & 0\end{bmatrix}\begin{bmatrix} \frac{1}{\sqrt{ 2 }} & -\frac{1}{\sqrt{ 2 }} \\ \frac{1}{\sqrt{ 2 }} & \frac{1}{\sqrt{ 2 }}\end{bmatrix}^T`$
 
