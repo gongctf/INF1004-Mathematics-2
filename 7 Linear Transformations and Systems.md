@@ -52,20 +52,20 @@ T:V \mapsto U
 $$
 
 - takes an input vector space **V** and produces an output vector space **U** such that it <font color="#00b0f0">satisfies</font>:
-	- For any $\vec{v_{1}},\vec{v_{2}}\in V$ and any scalar $k\in \mathbb{R}$
-	1. **Additivity**: $T(\vec{v_{1}}+\vec{v_{2}})=T(\vec{v_{1}})+T(\vec{v_{2}})$
-	2. **Homogeneity:** $T(kv)=kT(v)$
+	- For any $`\vec{v_{1}},\vec{v_{2}}\in V`$ and any scalar $`k\in \mathbb{R}`$
+	1. **Additivity**: $`T(\vec{v_{1}}+\vec{v_{2}})=T(\vec{v_{1}})+T(\vec{v_{2}})`$
+	2. **Homogeneity:** $`T(kv)=kT(v)`$
 
 # Inverse of a Linear Transformation
 - The inverse of a linear transformation **might exist such that:**
 	- ![lineartransformation-image-4](attachments/lineartransformation-image-4.png)
 		- Where T is a function, A is a matrix
-		- Vector v transformed with $T$ into vector u
-			- $T(v)=u$
-			- $Av=u$
-		- Vector u transformed with $T^{-1}$ into vector v
-			- $T^{-1}(u)=v$
-			- $A^{-1}u=v$
+		- Vector v transformed with $`T`$ into vector u
+			- $`T(v)=u`$
+			- $`Av=u`$
+		- Vector u transformed with $`T^{-1}`$ into vector v
+			- $`T^{-1}(u)=v`$
+			- $`A^{-1}u=v`$
 
 
 Definition of an inverse linear transformation:
@@ -79,13 +79,13 @@ $$
 
 
 Invertible Matrix / Nonsingular Matrix:  
-A square matrix $A$ with $n\times n$ is called **invertible/nonsingular** if there exist a square $n \times n$ matrix $A^{-1}$ such that:  
-$AA^{-1}=A^{-1}A=I$
+A square matrix $`A`$ with $`n\times n`$ is called **invertible/nonsingular** if there exist a square $`n \times n`$ matrix $`A^{-1}`$ such that:  
+$`AA^{-1}=A^{-1}A=I`$
 - A **square** matrix is **invertible** if it has a [Multiplicative Inverse](../9Matrices/Matrices.md#Multiplicative%20Inverse)
-	- Inverse of Matrix A given by: $A^{-1}=\frac{A_{adj}}{\det(A)}$
+	- Inverse of Matrix A given by: $`A^{-1}=\frac{A_{adj}}{\det(A)}`$
 
 Checking the inverse of the matrix by using the definition:  
-For any square matrices ($2\times 2$ and $3\times 3$): $AA^{-1}=I$
+For any square matrices ($`2\times 2`$ and $`3\times 3`$): $`AA^{-1}=I`$
 
 # Solving Sets of Linear Equations (Inverse matrix method)
 Matrices is used to solve sets of linear equations
@@ -217,7 +217,7 @@ AM=\begin{bmatrix}
 $$
 
 - The square will enlarge by 4x
-- The determinant of A is $2\times 2-0=4$
+- The determinant of A is $`2\times 2-0=4`$
 	- Determinant gives the ratio of area of original square to the area of new square
 
 $$
@@ -236,7 +236,7 @@ AM=\begin{bmatrix}
 \end{gathered}
 $$
 
-- Determinant of A: $0.5\times 1-0=0.5$
+- Determinant of A: $`0.5\times 1-0=0.5`$
 - The area of the new square is halved
 
 $$
@@ -255,7 +255,7 @@ AM=\begin{bmatrix}
 \end{gathered}
 $$
 
-- Determinant of A: $-1\times 1-0=-1$
+- Determinant of A: $`-1\times 1-0=-1`$
 - The area of the new square is **reflected on the y-axis**
 
 ## 3D Cube Example
@@ -278,15 +278,15 @@ BM=\begin{bmatrix}
 \end{gathered}
 $$
 
-- Determinant of B: $2\times 2\times 2=8$
+- Determinant of B: $`2\times 2\times 2=8`$
 	- The volume of the cube will **increase by factor** of 8
 
 # Cramer's Rule
 - A method to solve sets of linear equations
 Given:
-- $a_{11}x+a_{12}y+a_{13}z=b_{1}$
-- $a_{21}x+a_{22}y+a_{23}z=b_{2}$
-- $a_{31}x+a_{32}y+a_{33}z=b_{3}$
+- $`a_{11}x+a_{12}y+a_{13}z=b_{1}`$
+- $`a_{21}x+a_{22}y+a_{23}z=b_{2}`$
+- $`a_{31}x+a_{32}y+a_{33}z=b_{3}`$
 Can solve:
 
 $$
@@ -361,7 +361,7 @@ $$
 
 # Gaussian Elimination
 A matrix-like way to solve simultaneous equations
-- Can only solve equations that are consistent with finite solutions $\downarrow$
+- Can only solve equations that are consistent with finite solutions $`\downarrow`$
 
 Example:
 
@@ -388,10 +388,10 @@ y
 \end{gathered}
 $$
 
-- Goal: To make specific elements on the left to be 0 and the diagonal to be 1 (or not)$\downarrow$
+- Goal: To make specific elements on the left to be 0 and the diagonal to be 1 (or not)$`\downarrow`$
 	- Row echelon form
 - 3 methods to solve using matrices 
-	1. <font color="#00b0f0">Scale</font>: Multiply a row by constant k, $k\neq 0$
+	1. <font color="#00b0f0">Scale</font>: Multiply a row by constant k, $`k\neq 0`$
 	2. <font color="#00b0f0">Swapping</font> rows
 	3. <font color="#00b0f0">Elimination</font>: adding or subtracting a multiple of 1 row from another
 
@@ -474,10 +474,10 @@ $$
 - The partial **row echelon form** in the final matrix is the bottom-left triangle of 0s
 
 # Special cases of Sets of Linear Equations
-1. If a row is derived $\begin{bmatrix}0 & 0 & 0 & | & 7\end{bmatrix}\implies 0=7$
+1. If a row is derived $`\begin{bmatrix}0 & 0 & 0 & | & 7\end{bmatrix}\implies 0=7`$
 	- This is impossible and the linear equation is **parallel** on the plane
 	- **System of equations is inconsistent with No solution** 
-2. If a row is derived $\begin{bmatrix}0 & 0 & 0 & | & 0\end{bmatrix}\implies 0=0$
+2. If a row is derived $`\begin{bmatrix}0 & 0 & 0 & | & 0\end{bmatrix}\implies 0=0`$
 	- This is possible
 	- However, 1 equation is a copy/same of the another
 	- **Consistent with Infinite solutions**
@@ -487,7 +487,7 @@ $$
 Definition: An inconsistent system occurs when, after obtaining an augmented matrix, 1 row of numbers on the left side of the vertical line are all 0s but a 0 does not appear in the same row on the right side of the vertical line
 - indicates that the system has no solution
 Example:  
-$\begin{bmatrix}1 & -1 & -2  & | & 2 \\ 0 & 1 & -10 & | & -1 \\ 0 & 0 & 0 & | & 5\end{bmatrix}$
+$`\begin{bmatrix}1 & -1 & -2  & | & 2 \\ 0 & 1 & -10 & | & -1 \\ 0 & 0 & 0 & | & 5\end{bmatrix}`$
 - It has no solutions
 
 ## Dependent Systems
@@ -495,7 +495,7 @@ Definition: If a matrix is obtained and a 0 appears across an entire row, the sy
 - indicates **all equations (rows) in the SLE** are <font color="#00b0f0">linearly independent</font>
 - 1 equation can be expressed as a linear combination of the other equations
 Example:  
-$\begin{bmatrix}1 & 0 & -12 & | & 1 \\ 0 & 1 & -10 & | & -1 \\ 0 & 0 & 0 & | & 0\end{bmatrix}$
+$`\begin{bmatrix}1 & 0 & -12 & | & 1 \\ 0 & 1 & -10 & | & -1 \\ 0 & 0 & 0 & | & 0\end{bmatrix}`$
 - z = z + 0
 - Because z can be any value to solve the SLE, this SLE has infinite solutions
 
